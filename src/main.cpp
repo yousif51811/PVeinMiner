@@ -44,7 +44,7 @@ pumpkin::Metadata get_meta() {
     static constexpr std::string_view permissions[] = {"fs.read.data", "fs.write.data"};
     return {
         .name = "pveinminer",
-        .version = "0.1.1",
+        .version = "0.2.0",
         .authors = authors,
         .description = "Mine the whole vein on mining a single ore to make mining more fun.",
         .permissions = permissions,
